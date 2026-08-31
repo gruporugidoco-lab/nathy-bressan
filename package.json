@@ -1,0 +1,8 @@
+{
+  "name": "nathy-bressan",
+  "private": true,
+  "description": "Nathy Bressan | Nail Designer — landing premium, Tubarão/SC.",
+  "scripts": {
+    "start": "npx --yes serve . -p 5175 --no-clipboard"
+  }
+}
